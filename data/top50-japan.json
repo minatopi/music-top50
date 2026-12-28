@@ -1,407 +1,407 @@
 {
   "playlist": "Top 50 - Japan",
   "playlist_id": "37i9dQZEVXbKXQ4mDTEBXq",
-  "fetched_at": "2026-12-27T04:37:52.588942+00:00",
+  "fetched_at": "2026-12-28T05:00:09.522558+00:00",
   "tracks": [
     {
       "rank": 1,
-      "title": "クリスマスソング",
-      "artist": "back number",
-      "duration": "5:40",
-      "play_count": 519184,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/5P8ZvBQoCrujjNcLAxO3Su"
-    },
-    {
-      "rank": 2,
-      "title": "All I Want for Christmas Is You",
-      "artist": "マライア・キャリー",
-      "duration": "4:01",
-      "play_count": 402484,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/0bYg9bo50gSsH3LtXe2SQn"
-    },
-    {
-      "rank": 3,
       "title": "Yes! 東京",
       "artist": "EBiDAN (恵比寿学園男子部)",
       "duration": "3:40",
-      "play_count": 375241,
+      "play_count": 416465,
       "spotify_url": "https://open.spotify.com/intl-ja/track/7L1UsUbSqowTKwrgT0v8AS"
     },
     {
+      "rank": 2,
+      "title": "結び",
+      "artist": "Ayumu Imazu",
+      "duration": "3:26",
+      "play_count": 333479,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/2j0mQg77Ivev2aIksyiiqc"
+    },
+    {
+      "rank": 3,
+      "title": "しわあわせ",
+      "artist": "Vaundy",
+      "duration": "4:33",
+      "play_count": 309587,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/4GvJskA0Jn4NorP2YWxuaf"
+    },
+    {
       "rank": 4,
-      "title": "Santa Tell Me",
-      "artist": "アリアナ・グランデ",
-      "duration": "3:24",
-      "play_count": 334937,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/0lizgQ7Qw35od7CYaoMBZb"
+      "title": "クリスマスソング",
+      "artist": "back number",
+      "duration": "5:40",
+      "play_count": 303652,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/5P8ZvBQoCrujjNcLAxO3Su"
     },
     {
       "rank": 5,
       "title": "ヒロイン",
       "artist": "back number",
       "duration": "4:29",
-      "play_count": 329355,
+      "play_count": 299424,
       "spotify_url": "https://open.spotify.com/intl-ja/track/3hBAYbAECEix9raaTq8S3H"
     },
     {
       "rank": 6,
-      "title": "結び",
-      "artist": "Ayumu Imazu",
-      "duration": "3:26",
-      "play_count": 326551,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/2j0mQg77Ivev2aIksyiiqc"
-    },
-    {
-      "rank": 7,
-      "title": "しわあわせ",
-      "artist": "Vaundy",
-      "duration": "4:33",
-      "play_count": 299711,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/4GvJskA0Jn4NorP2YWxuaf"
-    },
-    {
-      "rank": 8,
-      "title": "Last Christmas",
-      "artist": "ワム！",
-      "duration": "4:22",
-      "play_count": 297104,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/2FRnf9qhLbvw8fu4IBXx78"
-    },
-    {
-      "rank": 9,
       "title": "ブルーアンバー",
       "artist": "back number",
       "duration": "3:27",
-      "play_count": 261786,
+      "play_count": 286636,
       "spotify_url": "https://open.spotify.com/intl-ja/track/35MeePbBnryubkVG0v8GbI"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "You're Under Arrest",
       "artist": "ILLIT",
       "duration": "3:01",
-      "play_count": 241652,
+      "play_count": 261318,
       "spotify_url": "https://open.spotify.com/intl-ja/track/7IY0j2xsQqaWtVqb17xpJG"
     },
     {
-      "rank": 11,
-      "title": "花束",
-      "artist": "back number",
-      "duration": "4:46",
-      "play_count": 233272,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/3QIAwtEEDOrv0g5NKCGrXZ"
-    },
-    {
-      "rank": 12,
-      "title": "メリクリ",
-      "artist": "BoA",
-      "duration": "5:32",
-      "play_count": 222405,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/3fxaN9pj6g4crVCzMTqRd0"
-    },
-    {
-      "rank": 13,
+      "rank": 8,
       "title": "It's Me",
       "artist": "ILLIT",
       "duration": "2:18",
-      "play_count": 219472,
+      "play_count": 239086,
       "spotify_url": "https://open.spotify.com/intl-ja/track/1D5L58KLBbceOynTP4DQnY"
     },
     {
-      "rank": 14,
+      "rank": 9,
+      "title": "花束",
+      "artist": "back number",
+      "duration": "4:46",
+      "play_count": 232696,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/3QIAwtEEDOrv0g5NKCGrXZ"
+    },
+    {
+      "rank": 10,
       "title": "告白",
       "artist": "Ayumu Imazu",
       "duration": "3:37",
-      "play_count": 218124,
+      "play_count": 223360,
       "spotify_url": "https://open.spotify.com/intl-ja/track/5oqqAXPyGPmDJvAhE2YRNg"
     },
     {
-      "rank": 15,
-      "title": "ハッピーエンド",
-      "artist": "back number",
-      "duration": "5:14",
-      "play_count": 216214,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/4GqO80eGXA542oTvlYv4LS"
-    },
-    {
-      "rank": 16,
-      "title": "白い恋人達 [2022 Remaster]",
-      "artist": "桑田佳祐",
-      "duration": "4:42",
-      "play_count": 211149,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/1SQiB9KEx06RbXuGmqCLuc"
-    },
-    {
-      "rank": 17,
-      "title": "水平線",
-      "artist": "back number",
-      "duration": "4:48",
-      "play_count": 199322,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/3RvdkNMcSy71m0aT6UF9Uf"
-    },
-    {
-      "rank": 18,
+      "rank": 11,
       "title": "運命さがし",
       "artist": "マカロニえんぴつ",
       "duration": "3:25",
-      "play_count": 197743,
+      "play_count": 216541,
       "spotify_url": "https://open.spotify.com/intl-ja/track/76lukrvGiAM7GBcjE4Gx4h"
     },
     {
-      "rank": 19,
-      "title": "高嶺の花子さん",
+      "rank": 12,
+      "title": "ハッピーエンド",
       "artist": "back number",
-      "duration": "4:54",
-      "play_count": 191332,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/2jdbZGFp8KVTuk0YxDNL4l"
+      "duration": "5:14",
+      "play_count": 215836,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/4GqO80eGXA542oTvlYv4LS"
     },
     {
-      "rank": 20,
-      "title": "Brand New",
-      "artist": "Mrs. GREEN APPLE",
-      "duration": "3:31",
-      "play_count": 191182,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/2kcc5rt7nTT99Rjr7BBVP5"
-    },
-    {
-      "rank": 21,
-      "title": "silent",
-      "artist": "SEKAI NO OWARI",
-      "duration": "5:10",
-      "play_count": 190030,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/7LsVUX6kePVHSohmWmAwaO"
-    },
-    {
-      "rank": 22,
+      "rank": 13,
       "title": "好きすぎて滅！",
       "artist": "M!LK",
       "duration": "3:32",
-      "play_count": 184698,
+      "play_count": 210853,
       "spotify_url": "https://open.spotify.com/intl-ja/track/0vDqNzQqEhl7boeRS3Joli"
     },
     {
-      "rank": 23,
-      "title": "Love Options",
-      "artist": "BESTie",
-      "duration": "3:14",
-      "play_count": 182753,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/25dC749Jog05Y43fZs2gfU"
+      "rank": 14,
+      "title": "Brand New",
+      "artist": "Mrs. GREEN APPLE",
+      "duration": "3:31",
+      "play_count": 208730,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/2kcc5rt7nTT99Rjr7BBVP5"
     },
     {
-      "rank": 24,
-      "title": "奏(かなで)",
-      "artist": "スキマスイッチ",
-      "duration": "5:28",
-      "play_count": 182641,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/5RbMlPFL4gVyEHW2lEOuzG"
+      "rank": 15,
+      "title": "水平線",
+      "artist": "back number",
+      "duration": "4:48",
+      "play_count": 205935,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/3RvdkNMcSy71m0aT6UF9Uf"
     },
     {
-      "rank": 25,
+      "rank": 16,
+      "title": "高嶺の花子さん",
+      "artist": "back number",
+      "duration": "4:54",
+      "play_count": 193945,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/2jdbZGFp8KVTuk0YxDNL4l"
+    },
+    {
+      "rank": 17,
       "title": "Soranji",
       "artist": "Mrs. GREEN APPLE",
       "duration": "5:43",
-      "play_count": 180816,
+      "play_count": 192002,
       "spotify_url": "https://open.spotify.com/intl-ja/track/3YML5IHoqWbw9c9vJJvrvM"
     },
     {
-      "rank": 26,
-      "title": "春が灯り - When Spring Glows",
-      "artist": "米津玄師",
-      "duration": "3:24",
-      "play_count": 179362,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/6YRbYPBqvwosSDIak2jkS7"
-    },
-    {
-      "rank": 27,
+      "rank": 18,
       "title": "ダーリン",
       "artist": "Mrs. GREEN APPLE",
       "duration": "4:38",
-      "play_count": 172895,
+      "play_count": 190860,
       "spotify_url": "https://open.spotify.com/intl-ja/track/7ikOwlVju9HYUKthPiNHwr"
+    },
+    {
+      "rank": 19,
+      "title": "奏(かなで)",
+      "artist": "スキマスイッチ",
+      "duration": "5:28",
+      "play_count": 190307,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/5RbMlPFL4gVyEHW2lEOuzG"
+    },
+    {
+      "rank": 20,
+      "title": "ライラック",
+      "artist": "Mrs. GREEN APPLE",
+      "duration": "4:49",
+      "play_count": 184793,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/21VsLvoE7elUmJZLSawaMh"
+    },
+    {
+      "rank": 21,
+      "title": "春が灯り - When Spring Glows",
+      "artist": "米津玄師",
+      "duration": "3:24",
+      "play_count": 181631,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/6YRbYPBqvwosSDIak2jkS7"
+    },
+    {
+      "rank": 22,
+      "title": "Love Options",
+      "artist": "BESTie",
+      "duration": "3:14",
+      "play_count": 180846,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/25dC749Jog05Y43fZs2gfU"
+    },
+    {
+      "rank": 23,
+      "title": "lulu.",
+      "artist": "Mrs. GREEN APPLE",
+      "duration": "4:32",
+      "play_count": 171187,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/6RWQ0enEtrtUE0zVNdpUcw"
+    },
+    {
+      "rank": 24,
+      "title": "爆裂愛してる",
+      "artist": "M!LK",
+      "duration": "3:25",
+      "play_count": 170039,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/1F1hibBCtNeObRMmEMLHNh"
+    },
+    {
+      "rank": 25,
+      "title": "点描の唄",
+      "artist": "Mrs. GREEN APPLE",
+      "duration": "5:07",
+      "play_count": 169911,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/1sIIlVrnPhrvmTrHtzM7tV"
+    },
+    {
+      "rank": 26,
+      "title": "ザッツ！超常",
+      "artist": "M!LK",
+      "duration": "3:25",
+      "play_count": 169771,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/5u9rjyUgfIJXRk0RHKQ2GK"
+    },
+    {
+      "rank": 27,
+      "title": "夢中",
+      "artist": "BE:FIRST",
+      "duration": "3:09",
+      "play_count": 169659,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/7KNY1e9x1MDvpBAmIAN3tz"
     },
     {
       "rank": 28,
       "title": "恋",
       "artist": "back number",
       "duration": "4:13",
-      "play_count": 165744,
+      "play_count": 168218,
       "spotify_url": "https://open.spotify.com/intl-ja/track/7f9DsQEsIoeTwKxV6shsom"
     },
     {
       "rank": 29,
-      "title": "Last Christmas",
-      "artist": "アリアナ・グランデ",
-      "duration": "3:23",
-      "play_count": 164348,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/5xDrO9DEDJGUQGfyoHvgDJ"
-    },
-    {
-      "rank": 30,
-      "title": "日曜日",
-      "artist": "back number",
-      "duration": "3:44",
-      "play_count": 162477,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/1LDxe7AgJ7DRYdV012EmyR"
-    },
-    {
-      "rank": 31,
-      "title": "lulu.",
-      "artist": "Mrs. GREEN APPLE",
-      "duration": "4:32",
-      "play_count": 160791,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/6RWQ0enEtrtUE0zVNdpUcw"
-    },
-    {
-      "rank": 32,
       "title": "マリーゴールド",
       "artist": "あいみょん",
       "duration": "5:06",
-      "play_count": 158773,
+      "play_count": 165642,
       "spotify_url": "https://open.spotify.com/intl-ja/track/2cKiHG16JBiqHdi7Llq0r7"
     },
     {
-      "rank": 33,
-      "title": "夢中",
-      "artist": "BE:FIRST",
-      "duration": "3:09",
-      "play_count": 158426,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/7KNY1e9x1MDvpBAmIAN3tz"
-    },
-    {
-      "rank": 34,
-      "title": "ライラック",
-      "artist": "Mrs. GREEN APPLE",
-      "duration": "4:49",
-      "play_count": 157819,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/21VsLvoE7elUmJZLSawaMh"
-    },
-    {
-      "rank": 35,
+      "rank": 30,
       "title": "HAPPY BIRTHDAY",
       "artist": "back number",
       "duration": "4:18",
-      "play_count": 157092,
+      "play_count": 163901,
       "spotify_url": "https://open.spotify.com/intl-ja/track/4FMz2RFrbDGzJO7K4D0vS3"
     },
     {
-      "rank": 36,
-      "title": "ザッツ！超常",
-      "artist": "M!LK",
-      "duration": "3:25",
-      "play_count": 156637,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/5u9rjyUgfIJXRk0RHKQ2GK"
-    },
-    {
-      "rank": 37,
-      "title": "爆裂愛してる",
-      "artist": "M!LK",
-      "duration": "3:25",
-      "play_count": 156049,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/1F1hibBCtNeObRMmEMLHNh"
-    },
-    {
-      "rank": 38,
-      "title": "幸せ",
-      "artist": "back number",
-      "duration": "6:37",
-      "play_count": 153070,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/1YVuXOCjN1GkGYqZ8RCcF3"
-    },
-    {
-      "rank": 39,
-      "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-      "artist": "YAO",
-      "duration": "3:54",
-      "play_count": 152174,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/7HNGIBi7xkcN1YGyhdjPkA"
-    },
-    {
-      "rank": 40,
-      "title": "点描の唄",
-      "artist": "Mrs. GREEN APPLE",
-      "duration": "5:07",
-      "play_count": 151735,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/1sIIlVrnPhrvmTrHtzM7tV"
-    },
-    {
-      "rank": 41,
-      "title": "瞬き",
-      "artist": "back number",
-      "duration": "5:25",
-      "play_count": 150815,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/7hIfpcdUZcyCKHYy8gp49E"
-    },
-    {
-      "rank": 42,
-      "title": "Underneath the Tree",
-      "artist": "ケリー・クラークソン",
-      "duration": "3:49",
-      "play_count": 146990,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/3nAp4IvdMPPWEH9uuXFFV5"
-    },
-    {
-      "rank": 43,
-      "title": "BPM (feat. KREVA)",
-      "artist": "Kvi Baba",
-      "duration": "2:53",
-      "play_count": 146764,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/6SMUXzvpo1dGg1N7QaMjvy"
-    },
-    {
-      "rank": 44,
+      "rank": 31,
       "title": "怪獣の花唄",
       "artist": "Vaundy",
       "duration": "3:44",
-      "play_count": 144901,
+      "play_count": 158242,
       "spotify_url": "https://open.spotify.com/intl-ja/track/7dTW21YAJxnAOiUh7Rtu9S"
     },
     {
-      "rank": 45,
-      "title": "君はロックを聴かない",
-      "artist": "あいみょん",
-      "duration": "4:06",
-      "play_count": 143635,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/59eluCMn0XbOWqeWQ91FTM"
+      "rank": 32,
+      "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+      "artist": "YAO",
+      "duration": "3:54",
+      "play_count": 158216,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/7HNGIBi7xkcN1YGyhdjPkA"
     },
     {
-      "rank": 46,
+      "rank": 33,
+      "title": "日曜日",
+      "artist": "back number",
+      "duration": "3:44",
+      "play_count": 157754,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/1LDxe7AgJ7DRYdV012EmyR"
+    },
+    {
+      "rank": 34,
       "title": "IRIS OUT",
       "artist": "米津玄師",
       "duration": "2:31",
-      "play_count": 143385,
+      "play_count": 155260,
       "spotify_url": "https://open.spotify.com/intl-ja/track/59hVbgr8rfYkDbHfr8RcGI"
     },
     {
-      "rank": 47,
-      "title": "Dance on Christmas",
-      "artist": "BE:FIRST",
-      "duration": "3:43",
-      "play_count": 142886,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/70kkcyjSpxTaS9pnOE5Jlk"
+      "rank": 35,
+      "title": "BPM (feat. KREVA)",
+      "artist": "Kvi Baba",
+      "duration": "2:53",
+      "play_count": 154528,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/6SMUXzvpo1dGg1N7QaMjvy"
     },
     {
-      "rank": 48,
-      "title": "愛をこめて花束を",
-      "artist": "Superfly",
-      "duration": "4:55",
-      "play_count": 136010,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/7CmWXD3w1xOO53AAO4LRVQ"
+      "rank": 36,
+      "title": "君はロックを聴かない",
+      "artist": "あいみょん",
+      "duration": "4:06",
+      "play_count": 152415,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/59eluCMn0XbOWqeWQ91FTM"
     },
     {
-      "rank": 49,
-      "title": "オールドファッション",
+      "rank": 37,
+      "title": "幸せ",
       "artist": "back number",
-      "duration": "4:14",
-      "play_count": 133575,
-      "spotify_url": "https://open.spotify.com/intl-ja/track/0Xn30nT5EKFPsWvpiJ2Iav"
+      "duration": "6:37",
+      "play_count": 149434,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/1YVuXOCjN1GkGYqZ8RCcF3"
     },
     {
-      "rank": 50,
+      "rank": 38,
+      "title": "All I Want for Christmas Is You",
+      "artist": "マライア・キャリー",
+      "duration": "4:01",
+      "play_count": 147634,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/0bYg9bo50gSsH3LtXe2SQn"
+    },
+    {
+      "rank": 39,
+      "title": "白い恋人達 [2022 Remaster]",
+      "artist": "桑田佳祐",
+      "duration": "4:42",
+      "play_count": 147540,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/1SQiB9KEx06RbXuGmqCLuc"
+    },
+    {
+      "rank": 40,
+      "title": "瞬き",
+      "artist": "back number",
+      "duration": "5:25",
+      "play_count": 144126,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/7hIfpcdUZcyCKHYy8gp49E"
+    },
+    {
+      "rank": 41,
+      "title": "きらり",
+      "artist": "藤井 風",
+      "duration": "3:47",
+      "play_count": 136733,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/3L7ISJTvKx56uhsF28aJ4p"
+    },
+    {
+      "rank": 42,
       "title": "BUGS LIFE",
       "artist": "Number_i",
       "duration": "2:59",
-      "play_count": 133230,
+      "play_count": 135654,
       "spotify_url": "https://open.spotify.com/intl-ja/track/3v7lN33cCBrfm5bYDDyAE6"
+    },
+    {
+      "rank": 43,
+      "title": "silent",
+      "artist": "SEKAI NO OWARI",
+      "duration": "5:10",
+      "play_count": 132168,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/7LsVUX6kePVHSohmWmAwaO"
+    },
+    {
+      "rank": 44,
+      "title": "Santa Tell Me",
+      "artist": "アリアナ・グランデ",
+      "duration": "3:24",
+      "play_count": 129173,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/0lizgQ7Qw35od7CYaoMBZb"
+    },
+    {
+      "rank": 45,
+      "title": "A.T.W",
+      "artist": "Number_i",
+      "duration": "2:20",
+      "play_count": 125451,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/6UyQEtrdEsCdd8ADAahRrA"
+    },
+    {
+      "rank": 46,
+      "title": "愛をこめて花束を",
+      "artist": "Superfly",
+      "duration": "4:55",
+      "play_count": 125011,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/7CmWXD3w1xOO53AAO4LRVQ"
+    },
+    {
+      "rank": 47,
+      "title": "メリクリ",
+      "artist": "BoA",
+      "duration": "5:32",
+      "play_count": 122811,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/3fxaN9pj6g4crVCzMTqRd0"
+    },
+    {
+      "rank": 48,
+      "title": "Last Christmas",
+      "artist": "ワム！",
+      "duration": "4:22",
+      "play_count": 120045,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "rank": 49,
+      "title": "花束を君に",
+      "artist": "宇多田ヒカル",
+      "duration": "4:38",
+      "play_count": 116837,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/31yv1hR9gw1WSEmtqsaZbD"
+    },
+    {
+      "rank": 50,
+      "title": "オールドファッション",
+      "artist": "back number",
+      "duration": "4:14",
+      "play_count": 116559,
+      "spotify_url": "https://open.spotify.com/intl-ja/track/0Xn30nT5EKFPsWvpiJ2Iav"
     }
   ]
 }
